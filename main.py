@@ -7,7 +7,7 @@ outage to <MAKEFUN_OUTPUT_DIR>/entry.txt (default /output).
 
 import os
 
-EXCUSE = "I ran the migration against production because staging kept saying no. Staging was right."
+EXCUSE = "I flipped the kill switch to test the kill switch. It works."
 
 
 def main() -> None:
